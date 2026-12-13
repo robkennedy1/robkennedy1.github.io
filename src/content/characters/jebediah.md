@@ -4,7 +4,7 @@ kind: pc
 race: "Dwarf"
 role: "Cleric"
 status: alive
-image: /images/players/jebediah.jpeg
+image: /images/players/jebediah.png
 order: 2
 ---
 
